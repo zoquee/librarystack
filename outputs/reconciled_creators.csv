@@ -1,31 +1,97 @@
-original_name,official_name,authority_uri,confidence
-Telesphoreo Tangelo,,,NO_MATCH
-MinnesotaGoldenGophersFootball,,,NO_MATCH
-Apple Inc.,Apple Inc.,http://id.loc.gov/authorities/names/no2019024399,HIGH
-Aaron.Schwartz,,,NO_MATCH
-Cellabrite,,,NO_MATCH
-Myself?,"Myself, 18th century",http://id.loc.gov/authorities/names/nb2012014359,MEDIUM
-No records,,,NO_MATCH
-JackManifoldTV,,,NO_MATCH
-Twitter,Twitter,http://id.loc.gov/authorities/names/n2009031956,MEDIUM
-"מוזיאון ישראל/מרכז למורשת אר""ץ",,,NO_MATCH
-SF Planning,,,NO_MATCH
-Microsoft News,,,NO_MATCH
-Vijay Katyal & D.M.Hegde,,,NO_MATCH
-Joni Makarroni - MarÃ­a Canelonni,,,NO_MATCH
-WE EXIST EVEN DEAD,,,NO_MATCH
-Bunjee Jumper,,,NO_MATCH
-tonnis,"Tönnis, D. (Dietrich)",http://id.loc.gov/authorities/names/n82110893,MEDIUM
-Ottery2100,,,NO_MATCH
-hshsh,,,NO_MATCH
-ناهید جعفری دهکردی,,,NO_MATCH
-Muhammad Kamran Nasar,,,NO_MATCH
-Harinder Mahajan PH.D,,,NO_MATCH
-Fonts,"Fontsa, Jerry Ismaël",http://id.loc.gov/authorities/names/no2025097001,MEDIUM
-investment,"Investment Adviser Regulation, ALI-ABA Course of Study (USE ALI-ABA Course of Study: Investment Adviser Regulation)",http://id.loc.gov/authorities/names/n80093840,MEDIUM
-Sanyi Rodríguez Taboada,,,NO_MATCH
-JontyMaster,,,NO_MATCH
-Шалом Михайлович Тараканов,,,NO_MATCH
-guillermo soler,,,NO_MATCH
-SV Creation,,,NO_MATCH
-Micathon Corp,,,NO_MATCH
+original,records,status,heading,uri
+Picture Member,3,SIMILAR,Member of the wedding (Motion picture),
+tonnis,2,SIMILAR,"Tönnis, D. (Dietrich)",
+Aanchal yadav,1,NO_MATCH,,
+Aaron J Clarke,1,EXACT,"Clarke, Aaron J.",http://id.loc.gov/authorities/names/n2012028194
+Aaron.Schwartz,1,NO_MATCH,,
+Adauto Neves,1,NO_MATCH,,
+Angelo,1,EXACT,Angelo,http://id.loc.gov/authorities/names/n94008384
+Apple Inc.,1,EXACT,Apple Inc.,http://id.loc.gov/authorities/names/no2019024399
+Bunjee Jumper,1,NO_MATCH,,
+CONVOLK,1,NO_MATCH,,
+Cambridge college,1,SIMILAR,"Shaw, William, student in Trinity College, Cambridge",
+Catalina,1,SIMILAR,"Catalina, Antonio R. de",
+Cellabrite,1,NO_MATCH,,
+Chekmed Systems,1,NO_MATCH,,
+Condessa de Melo,1,SIMILAR,"Proença-a-Velha, Condessa de, 1864-1944",
+Creador del contenido,1,NO_MATCH,,
+Dale C. Maley,1,EXACT,"Maley, Dale C.",http://id.loc.gov/authorities/names/n99276052
+Dash,1,AMBIGUOUS,Delft architectural studies on housing | Digital Art Society of Hawaiʻi | National Center for Chronic Disease Prevention and Health Promotion (U.S.). Division of Adolescent and School Health,http://id.loc.gov/authorities/names/no2010125246 | http://id.loc.gov/authorities/names/no2007115162 | http://id.loc.gov/authorities/names/no98085750
+Davide Lombardo,1,EXACT,"Lombardo, Davide",http://id.loc.gov/authorities/names/nr00028961
+Default,1,SIMILAR,Default (Choreographic work : Farber),
+Dr. Hamdy El-Atfy,1,NO_MATCH,,
+Edi Supriyanto,1,SIMILAR,"Supriyanto, Edy",
+Electronic Arts,1,SIMILAR,Electronic Arts (Firm),
+Ellin Stein,1,EXACT,"Stein, Ellin",http://id.loc.gov/authorities/names/n2013016325
+EllisIsland,1,NO_MATCH,,
+Emanuele Aiello,1,NO_MATCH,,
+Fonts,1,SIMILAR,Col·lecció Fonts i estudis,
+Francis Mok,1,EXACT,"Mok, Francis",http://id.loc.gov/authorities/names/nb2010020155
+GENESI2021,1,NO_MATCH,,
+GENESIS,1,AMBIGUOUS,Colección Génesis | Collection Sambela Gen3230,http://id.loc.gov/authorities/names/n93113163 | http://id.loc.gov/authorities/names/no2005116251
+GENESIS2023,1,NO_MATCH,,
+GENSESIS 2021,1,NO_MATCH,,
+GNESIS2024,1,NO_MATCH,,
+Gallaplacidia,1,NO_MATCH,,
+Gill Cleeren,1,EXACT,"Cleeren, Gill",http://id.loc.gov/authorities/names/no2016097882
+Harinder Mahajan PH.D,1,NO_MATCH,,
+Harrison Luke,1,AMBIGUOUS,"Harrison, Luke, -1578 | Harrison, Luke, 1992- | Harrison, Luke",http://id.loc.gov/authorities/names/nr95024654 | http://id.loc.gov/authorities/names/no2014083215 | http://id.loc.gov/authorities/names/nr92005958
+Hüseyn Hilmi Işık,1,SIMILAR,"Işık, Hüseyin Hilmi",
+JackManifoldTV,1,NO_MATCH,,
+Jesus Christ,1,EXACT,Jesus Christ,http://id.loc.gov/authorities/names/n79084784
+Joni Makarroni - MarÃ­a Canelonni,1,NO_MATCH,,
+JontyMaster,1,NO_MATCH,,
+Juan Manuel Dato Ruiz,1,NO_MATCH,,
+Kevin Dockx,1,EXACT,"Dockx, Kevin",http://id.loc.gov/authorities/names/no2016097367
+LCS Janitorial Services,1,NO_MATCH,,
+Lachprog,1,NO_MATCH,,
+Laurent Guidali,1,NO_MATCH,,
+Marty (Costa Mesa),1,NO_MATCH,,
+Matagouri,1,NO_MATCH,,
+Micathon Corp,1,NO_MATCH,,
+Microsoft News,1,NO_MATCH,,
+MinnesotaGoldenGophersFootball,1,NO_MATCH,,
+Muhammad Kamran Nasar,1,NO_MATCH,,
+Myself?,1,SIMILAR,Myself a Living Torch (Musical group),
+No records,1,SIMILAR,"""3.11 no Kiroku"" Kankō Iinkai",
+Ophelie Boisvert,1,NO_MATCH,,
+Ottery2100,1,NO_MATCH,,
+P Segal,1,SIMILAR,"Segal, Philip, 1915-",
+Robert Lee,1,SIMILAR,Robert Lee Blaffer Trust,
+Robert Wright,1,AMBIGUOUS,"Wright, Robert, -1626 | Wright, Robert, 1677- | Wright, Robert, 1560-1643",http://id.loc.gov/authorities/names/nr94039646 | http://id.loc.gov/authorities/names/nr93043046 | http://id.loc.gov/authorities/names/n85215365
+Rock the Vote,1,EXACT,Rock the Vote,http://id.loc.gov/authorities/names/n93025715
+SF Planning,1,NO_MATCH,,
+SV Creation,1,NO_MATCH,,
+Sanyi Rodríguez Taboada,1,NO_MATCH,,
+Sarah Marble Stewart,1,NO_MATCH,,
+Sarvanand Koul Premi Collection_Part10,1,NO_MATCH,,
+Scott Barry,1,AMBIGUOUS,"Scott, Barry, 1955-2020 | Scott, Barry, 1967- | Scott, Barry, 1963- | Barry, Scott | Scott, Barry",http://id.loc.gov/authorities/names/no2009085330 | http://id.loc.gov/authorities/names/no2019161111 | http://id.loc.gov/authorities/names/n93114207 | http://id.loc.gov/authorities/names/n78059956 | http://id.loc.gov/authorities/names/no95060672
+Telesphoreo Tangelo,1,NO_MATCH,,
+Tracey Ho,1,EXACT,"Ho, Tracey, 1976-",http://id.loc.gov/authorities/names/n2008011980
+Twitter,1,EXACT,Twitter,http://id.loc.gov/authorities/names/n2009031956
+United States,1,AMBIGUOUS,United States | United States,http://id.loc.gov/authorities/names/n78095330-781 | http://id.loc.gov/authorities/names/n78095330
+Urban Strategies Inc.,1,EXACT,Urban Strategies Inc.,http://id.loc.gov/authorities/names/no2022118421
+VR Addicts,1,NO_MATCH,,
+Valeastra,1,NO_MATCH,,
+Victoria Coren,1,EXACT,"Coren, Victoria, 1972-",http://id.loc.gov/authorities/names/no2009005507
+Vijay Katyal & D.M.Hegde,1,NO_MATCH,,
+W3schools,1,EXACT,w3schools,http://id.loc.gov/authorities/names/no2012011237
+WE EXIST EVEN DEAD,1,NO_MATCH,,
+Waikiki knife,1,NO_MATCH,,
+chimay,1,EXACT,Collection Chimay,http://id.loc.gov/authorities/names/n2003078657
+"figosdev, others",1,NO_MATCH,,
+freekonek,1,NO_MATCH,,
+guillermo soler,1,SIMILAR,"Soler García de Oteyza, Guillermo, 1974-",
+hshsh,1,NO_MATCH,,
+investment,1,SIMILAR,Investment & Business in Ajman. Arabic,
+jhaIPOEW,1,NO_MATCH,,
+jornal da epoca,1,NO_MATCH,,
+petty,1,SIMILAR,Petty Booka (Musical group),
+pikaa,1,SIMILAR,"Pikaar, Ilje",
+polymorphic systems,1,NO_MATCH,,
+qsffsf,1,NO_MATCH,,
+viebybro,1,NO_MATCH,,
+Шалом Михайлович Тараканов,1,NO_MATCH,,
+"מוזיאון ישראל/מרכז למורשת אר""ץ",1,NO_MATCH,,
+سید عبد الله الافغاني,1,NO_MATCH,,
+ناهید جعفری دهکردی,1,NO_MATCH,,

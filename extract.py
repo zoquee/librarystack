@@ -1,36 +1,30 @@
-import requests
-import pandas as pd
-from time import sleep
+"""Step 1. Save records from the Internet Archive as CSV."""
+import argparse
 
-def get_data_from_internet_archive():
-    print("Getting data from Internet Archive...")
-    
-    url = "https://archive.org/advancedsearch.php"
-    
-    fields = ["identifier", "title", "creator", "date", "subject", "language", "collection"]
-    
-    params = {
-        "q": "collection:opensource AND mediatype:texts",
-        "fl[]": fields,
-        "rows": 500,
-        "output": "json"
-    }
-    
-    response = requests.get(url, params=params)
-    data = response.json()
-    
-    records = data["response"]["docs"]
-    
-    df = pd.DataFrame(records)
-    df.to_csv("data/raw_collections.csv", index=False)
-    
-    print(f"Done! Got {len(df)} records")
-    print(f"Saved to: data/raw_collections.csv")
-    
-    print(f"\nQuick check:")
-    print(f"  Missing titles: {df['title'].isnull().sum()}")
-    print(f"  Missing creators: {df['creator'].isnull().sum()}")
-    print(f"  Missing dates: {df['date'].isnull().sum()}")
+import pandas as pd
+import requests
+
+from records import RAW
+
+FIELDS = ["identifier", "title", "creator", "date", "subject", "language", "collection"]
+
+
+def extract(query, rows, path):
+    response = requests.get(
+        "https://archive.org/advancedsearch.php",
+        params={"q": query, "fl[]": FIELDS, "rows": rows, "output": "json"},
+        timeout=60,
+    )
+    response.raise_for_status()
+    table = pd.DataFrame(response.json()["response"]["docs"]).reindex(columns=FIELDS)
+    path.parent.mkdir(exist_ok=True)
+    table.to_csv(path, index=False, encoding="utf-8")
+    print(f"Saved {len(table)} records to {path}")
+
 
 if __name__ == "__main__":
-    get_data_from_internet_archive()
+    args = argparse.ArgumentParser(description=__doc__)
+    args.add_argument("--query", default="collection:opensource AND mediatype:texts")
+    args.add_argument("--rows", type=int, default=500)
+    options = args.parse_args()
+    extract(options.query, options.rows, RAW)

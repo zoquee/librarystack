@@ -1,133 +1,101 @@
-import pandas as pd
+"""Step 2. List every problem, and suggest a fix only where the answer is certain."""
+import argparse
 import re
-from datetime import datetime
+from datetime import date
+from pathlib import Path
 
-def check_record_quality(record, record_number):
-    problems = []
-    record_id = record.get('identifier', f'row_{record_number}')
-    
-    required_fields = ['identifier', 'title', 'creator', 'date']
-    for field in required_fields:
-        value = record.get(field)
-        if pd.isna(value) or str(value).strip() == '':
-            problems.append({
-                'record_id': record_id,
-                'field': field,
-                'problem': 'Missing required field',
-                'severity': 'CRITICAL',
-                'current_value': '',
-                'fix_suggestion': '[Needs manual review]'
-            })
-    
-    date_value = record.get('date')
-    if not pd.isna(date_value):
-        date_str = str(date_value).strip()
-        
-        if '-00-' in date_str or '-00' in date_str:
-            problems.append({
-                'record_id': record_id,
-                'field': 'date',
-                'problem': 'Invalid date (has 00)',
-                'severity': 'HIGH',
-                'current_value': date_str,
-                'fix_suggestion': '[Needs manual review]'
-            })
-        
-        if '/' in date_str:
-            problems.append({
-                'record_id': record_id,
-                'field': 'date',
-                'problem': 'Wrong date format (use YYYY-MM-DD)',
-                'severity': 'HIGH',
-                'current_value': date_str,
-                'fix_suggestion': date_str.replace('/', '-')
-            })
-    
-    lang_value = record.get('language')
-    if not pd.isna(lang_value):
-        lang_str = str(lang_value).strip().lower()
-        
-        if lang_str in ['en', 'english']:
-            problems.append({
-                'record_id': record_id,
-                'field': 'language',
-                'problem': 'Non-standard language code',
-                'severity': 'MEDIUM',
-                'current_value': lang_str,
-                'fix_suggestion': 'eng'
-            })
-    
-    creator_value = record.get('creator')
-    if not pd.isna(creator_value):
-        creator_str = str(creator_value).strip()
-        
-        if re.search(r'\b(dr\.?|prof\.?)\s', creator_str, re.IGNORECASE):
-            fixed = re.sub(r'\b(dr\.?|prof\.?)\s', '', creator_str, flags=re.IGNORECASE)
-            problems.append({
-                'record_id': record_id,
-                'field': 'creator',
-                'problem': 'Contains title prefix (Dr., Prof.)',
-                'severity': 'MEDIUM',
-                'current_value': creator_str,
-                'fix_suggestion': fixed.strip()
-            })
-        
-        if creator_str.islower() or creator_str.isupper():
-            problems.append({
-                'record_id': record_id,
-                'field': 'creator',
-                'problem': 'Inconsistent capitalization',
-                'severity': 'MEDIUM',
-                'current_value': creator_str,
-                'fix_suggestion': creator_str.title()
-            })
-    
-    return problems
+import pandas as pd
 
-def validate_all_records():
-    print("Loading data...")
-    df = pd.read_csv("data/raw_collections.csv")
-    print(f"Loaded {len(df)} records\n")
-    
-    print("Checking quality...")
-    all_problems = []
-    
-    for index, record in df.iterrows():
-        problems = check_record_quality(record, index)
-        all_problems.extend(problems)
-        
-        if (index + 1) % 100 == 0:
-            print(f"  Checked {index + 1}/{len(df)} records...")
-    
-    print(f"\nDone checking!\n")
-    
-    if len(all_problems) == 0:
-        print("✅ NO PROBLEMS FOUND! Dataset is clean.")
-        return
-    
-    df_problems = pd.DataFrame(all_problems)
-    df_problems.to_csv("outputs/audit_report.csv", index=False)
-    
-    print(f"{'='*60}")
-    print(f"AUDIT REPORT")
-    print(f"{'='*60}")
-    print(f"Total problems found: {len(all_problems)}")
-    print(f"Saved to: outputs/audit_report.csv\n")
-    
-    print("Problems by severity:")
-    for severity in ['CRITICAL', 'HIGH', 'MEDIUM', 'LOW']:
-        count = len([p for p in all_problems if p['severity'] == severity])
-        if count > 0:
-            print(f"  {severity:10s}: {count:4d}")
-    
-    print("\nProblems by field:")
-    field_counts = {}
-    for problem in all_problems:
-        field = problem['field']
-        field_counts[field] = field_counts.get(field, 0) + 1
-    
-    for field, count in sorted(field_counts.items(), key=lambda x: x[1], reverse=True):
-        print(f"  {field:15s}: {count:4d}")
+from records import MANUAL, OUT, RAW, load, terms, values
+
+# ISO 639-2/B codes for the spellings seen so far. Anything else goes to a person.
+LANGUAGES = {
+    "en": "eng", "english": "eng", "english (usa)": "eng", "fr": "fre", "fra": "fre", "french": "fre", "de": "ger",
+    "deu": "ger", "german": "ger", "pt": "por", "portuguese": "por", "es": "spa", "spanish": "spa", "it": "ita",
+    "italian": "ita", "ru": "rus", "russian": "rus", "cy": "wel", "cym": "wel", "welsh": "wel", "ell": "gre",
+    "greek": "gre", "co": "cos", "corsican": "cos", "ak": "aka", "akan": "aka", "hi": "hin", "hindi": "hin",
+    "kn": "kan", "kannada": "kan", "ta": "tam", "tamil": "tam", "sa": "san", "sanskrit": "san",
+}
+TITLE = re.compile(r"\b(?:dr|prof|professor)\b\.?\s+", re.I)
+
+
+def check_date(text):
+    """Return (problem, fix), or None when the date is a valid YYYY, YYYY-MM or YYYY-MM-DD."""
+    midnight = re.fullmatch(r"(\d{4}-\d{2}-\d{2})T00:00:00Z?", text)
+    plain = midnight.group(1) if midnight else text
+    slashes = re.fullmatch(r"(\d{4})/(\d{2})/(\d{2})", plain)
+    if slashes:
+        plain = "-".join(slashes.groups())
+    if re.fullmatch(r"\d{4}(-\d{2}){0,2}", plain):
+        try:
+            date.fromisoformat((plain + "-01-01")[:10])
+        except ValueError:
+            return "Date does not exist", MANUAL
+        if slashes:
+            return "Slashes in date", plain
+        return ("Time stored with date", plain) if midnight else None
+    # 03/04/2021 could be March or April, so nobody should guess.
+    return "Date is not YYYY-MM-DD", MANUAL
+
+
+def check_record(record, required, id_field):
+    found, record_id = [], record.get(id_field, "")
+
+    def add(field, problem, severity, fix=MANUAL):
+        found.append({"record_id": record_id, "field": field, "problem": problem, "severity": severity,
+                      "current_value": record.get(field, ""), "fix_suggestion": fix})
+
+    for field in required:
+        if not values(record.get(field, "")):
+            add(field, "Missing required field", "CRITICAL")
+
+    if values(record.get("date", "")):
+        result = check_date(record["date"].strip())
+        if result:
+            add("date", result[0], "HIGH" if result[1] == MANUAL else "LOW", result[1])
+
+    spoken = values(record.get("language", ""))
+    if spoken:
+        codes = [LANGUAGES.get(v.lower(), v.lower() if re.fullmatch(r"[a-zA-Z]{3}", v) else None) for v in spoken]
+        if None in codes:
+            add("language", "Unknown language", "MEDIUM")
+        elif list(dict.fromkeys(codes)) != spoken:
+            add("language", "Non-standard language code", "MEDIUM", "; ".join(dict.fromkeys(codes)))
+
+    for name in values(record.get("creator", "")):
+        if TITLE.search(name):
+            add("creator", "Title in name (Dr., Prof.)", "MEDIUM")
+        # NASA and Nasa are not the same, so case is only reported.
+        if name.islower() or (name.isupper() and " " in name):
+            add("creator", "Unusual capitals", "LOW")
+
+    subjects = [t.casefold() for t in terms(record.get("subject", ""))]
+    if len(subjects) != len(set(subjects)):
+        add("subject", "Repeated subject", "LOW")
+    return found
+
+
+def validate(table, required, id_field):
+    missing = [f for f in [id_field, *required] if f not in table.columns]
+    if missing:
+        raise SystemExit(f"These columns are not in the file: {', '.join(missing)}")
+    problems = [p for record in table.to_dict("records") for p in check_record(record, required, id_field)]
+    copies = table[table[id_field].duplicated(keep=False) & (table[id_field] != "")][id_field].unique()
+    problems += [{"record_id": i, "field": id_field, "problem": "Repeated identifier", "severity": "CRITICAL",
+                  "current_value": i, "fix_suggestion": MANUAL} for i in copies]
+    return pd.DataFrame(problems, columns=["record_id", "field", "problem", "severity", "current_value", "fix_suggestion"])
+
 
 if __name__ == "__main__":
-    validate_all_records()
+    args = argparse.ArgumentParser(description=__doc__)
+    args.add_argument("--input", type=Path, default=RAW)
+    args.add_argument("--required", default="identifier,title,creator,date", help="column names, separated by commas")
+    args.add_argument("--id", default="identifier", help="the column that identifies a record")
+    options = args.parse_args()
+    data = load(options.input)
+    report = validate(data, [f.strip() for f in options.required.split(",")], options.id)
+    OUT.mkdir(exist_ok=True)
+    report.to_csv(OUT / "audit_report.csv", index=False, encoding="utf-8")
+    print(f"{len(data)} records, {len(report)} problems, {(report.fix_suggestion != MANUAL).sum()} with a safe fix\n")
+    if len(report):
+        print(report.groupby(["field", "problem"]).size().to_string())

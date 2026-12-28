@@ -1,92 +1,44 @@
-import pandas as pd
+"""Step 4. Preview the safe fixes, or write a corrected copy with --apply. The source file never changes."""
+import argparse
 import json
-from datetime import datetime
+from datetime import datetime, timezone
+from pathlib import Path
 
-def load_fixes_from_audit_report():
-    print("Loading fixes from audit report...")
-    
-    df = pd.read_csv("outputs/audit_report.csv")
-    
-    df_fixable = df[df['fix_suggestion'] != '[Needs manual review]']
-    
-    print(f"Found {len(df_fixable)} fixable problems\n")
-    
-    return df_fixable
+from records import MANUAL, OUT, RAW, load
 
-def preview_changes(fixes_df):
-    print("="*60)
-    print("PREVIEW OF CHANGES (DRY RUN)")
-    print("="*60 + "\n")
-    
-    print(f"Total changes to make: {len(fixes_df)}\n")
-    
-    print("First 10 changes:\n")
-    for i, row in fixes_df.head(10).iterrows():
-        print(f"{i+1}. Record: {row['record_id']}")
-        print(f"   Field: {row['field']}")
-        print(f"   Current: {row['current_value']}")
-        print(f"   Will change to: {row['fix_suggestion']}")
-        print()
-    
-    if len(fixes_df) > 10:
-        print(f"... and {len(fixes_df) - 10} more changes\n")
 
-def apply_fixes(fixes_df, dry_run=True):
-    
-    if dry_run:
-        print("\n⚠️  DRY RUN MODE - Not making actual changes\n")
-        preview_changes(fixes_df)
-        return
-    
-    print("\n🔧 APPLYING FIXES...\n")
-    
-    df_original = pd.read_csv("data/raw_collections.csv")
-    df_updated = df_original.copy()
-    
-    changes_log = []
-    
-    for _, fix in fixes_df.iterrows():
-        record_id = fix['record_id']
-        field = fix['field']
-        new_value = fix['fix_suggestion']
-        
-        mask = df_updated['identifier'] == record_id
-        
-        if mask.any():
-            old_value = df_updated.loc[mask, field].values[0]
-            df_updated.loc[mask, field] = new_value
-            
-            changes_log.append({
-                'timestamp': datetime.now().isoformat(),
-                'record_id': record_id,
-                'field': field,
-                'old_value': str(old_value),
-                'new_value': str(new_value),
-                'status': 'SUCCESS'
-            })
-            
-            print(f"✓ Updated {record_id} - {field}")
-    
-    df_updated.to_csv("outputs/cleaned_collections.csv", index=False)
-    
-    with open("outputs/update_log.json", "w") as f:
-        json.dump(changes_log, f, indent=2)
-    
-    print(f"\n{'='*60}")
-    print(f"✅ UPDATE COMPLETE")
-    print(f"{'='*60}")
-    print(f"Changes made: {len(changes_log)}")
-    print(f"Updated data saved to: outputs/cleaned_collections.csv")
-    print(f"Change log saved to: outputs/update_log.json")
+def apply_fixes(table, report, id_field="identifier"):
+    """Return a corrected copy and a log. Skip a fix if the value is no longer the one that was checked."""
+    fixed, log = table.copy(), []
+    for fix in report[report.fix_suggestion != MANUAL].to_dict("records"):
+        rows = fixed.index[fixed[id_field] == fix["record_id"]]
+        entry = {"record_id": fix["record_id"], "field": fix["field"], "old_value": fix["current_value"], "new_value": fix["fix_suggestion"]}
+        if len(rows) != 1:
+            entry["status"] = "SKIPPED: identifier is not unique"
+        elif fixed.at[rows[0], fix["field"]] != fix["current_value"]:
+            entry["status"] = "SKIPPED: value has changed since the check"
+        else:
+            fixed.at[rows[0], fix["field"]] = fix["fix_suggestion"]
+            entry["status"] = "CHANGED"
+        log.append(entry)
+    return fixed, log
+
 
 if __name__ == "__main__":
-    print("🔄 Bulk Update Tool\n")
-    
-    fixes = load_fixes_from_audit_report()
-    
-    apply_fixes(fixes, dry_run=True)
-    
-    print("\n" + "="*60)
-    print("This was a DRY RUN - no changes were made")
-    print("="*60)
-
+    args = argparse.ArgumentParser(description=__doc__)
+    args.add_argument("--input", type=Path, default=RAW)
+    args.add_argument("--id", default="identifier")
+    args.add_argument("--apply", action="store_true", help="write the corrected copy and change log")
+    options = args.parse_args()
+    corrected, changes = apply_fixes(load(options.input), load(OUT / "audit_report.csv"), options.id)
+    done = [c for c in changes if c["status"] == "CHANGED"]
+    for change in done[:10]:
+        print(f"{change['record_id']}  {change['field']}: {change['old_value']} -> {change['new_value']}")
+    print(f"\n{len(done)} changes, {len(changes) - len(done)} skipped.")
+    if options.apply:
+        corrected.to_csv(OUT / "cleaned_collections.csv", index=False, encoding="utf-8")
+        record = {"applied_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "changes": changes}
+        (OUT / "update_log.json").write_text(json.dumps(record, indent=1, ensure_ascii=False), encoding="utf-8")
+        print("Saved outputs/cleaned_collections.csv and outputs/update_log.json")
+    else:
+        print("This was a preview. Add --apply to save a corrected copy.")

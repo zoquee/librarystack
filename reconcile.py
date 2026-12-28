@@ -1,153 +1,73 @@
+"""Step 3. Look up creators and subjects in the Library of Congress name and subject files.
+
+EXACT      one heading has the same words
+AMBIGUOUS  several headings have the same words, so a person must choose
+SIMILAR    the search found headings, but none has the same words
+NO_MATCH   the search found nothing
+ERROR      the lookup failed, which is not the same as no match
+"""
+import argparse
+import re
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+
 import pandas as pd
 import requests
-from time import sleep
 
-def lookup_creator_in_library_of_congress(name):
+from records import OUT, RAW, key, load, terms, values
+
+FILES = {"creators": "names", "subjects": "subjects"}
+
+
+def judge(text, hits):
+    """Compare what we asked for with what came back. Never trust the first hit just for being first."""
+    wanted, same = key(text), {}
+    for hit in hits:
+        shown = re.sub(r"\s*\(USE .*", "", hit.get("suggestLabel") or "")
+        if wanted and wanted in (key(hit.get("aLabel") or ""), key(shown)):
+            same[hit.get("uri", "")] = hit.get("aLabel") or shown
+    if len(same) == 1:
+        uri, label = next(iter(same.items()))
+        return {"status": "EXACT", "heading": label, "uri": uri}
+    if same:
+        return {"status": "AMBIGUOUS", "heading": " | ".join(same.values()), "uri": " | ".join(same)}
+    if hits:
+        return {"status": "SIMILAR", "heading": hits[0].get("aLabel") or hits[0].get("suggestLabel", ""), "uri": ""}
+    return {"status": "NO_MATCH", "heading": "", "uri": ""}
+
+
+def look_up(text, file):
+    url, hits = f"https://id.loc.gov/authorities/{file}/suggest2", []
     try:
-        url = "https://id.loc.gov/authorities/names/suggest2"
-        params = {'q': name, 'count': 3}
-        
-        response = requests.get(url, params=params, timeout=10)
-        data = response.json()
-        
-        if data.get('hits'):
-            best_match = data['hits'][0]
-            return {
-                'authority_uri': best_match.get('uri', ''),
-                'official_name': best_match.get('suggestLabel', ''),
-                'confidence': 'HIGH' if len(data['hits']) == 1 else 'MEDIUM'
-            }
-        
-        return None
-    
-    except Exception as e:
-        print(f"  Warning: Could not look up '{name[:40]}'")
-        return None
+        for kind in ("leftanchored", "keyword"):  # keyword also finds "Darwin, Charles" from "Charles Darwin"
+            response = requests.get(url, params={"q": text, "count": 20, "searchtype": kind}, timeout=20)
+            response.raise_for_status()
+            hits += response.json().get("hits") or []
+            result = judge(text, hits)
+            if result["status"] in ("EXACT", "AMBIGUOUS"):
+                break
+        return {"original": text, **result}
+    except (requests.RequestException, ValueError):
+        return {"original": text, "status": "ERROR", "heading": "", "uri": ""}
 
-def lookup_subject_in_library_of_congress(subject):
-    try:
-        url = "https://id.loc.gov/authorities/subjects/suggest2"
-        params = {'q': subject, 'count': 3}
-        
-        response = requests.get(url, params=params, timeout=10)
-        data = response.json()
-        
-        if data.get('hits'):
-            best_match = data['hits'][0]
-            return {
-                'authority_uri': best_match.get('uri', ''),
-                'official_term': best_match.get('suggestLabel', ''),
-                'confidence': 'HIGH' if len(data['hits']) == 1 else 'MEDIUM'
-            }
-        
-        return None
-    
-    except Exception as e:
-        print(f"  Warning: Could not look up '{subject[:40]}'")
-        return None
 
-def reconcile_all_creators():
-    print("\n" + "="*60)
-    print("MATCHING CREATOR NAMES")
-    print("="*60 + "\n")
-    
-    df = pd.read_csv("data/raw_collections.csv")
-    
-    creators = df[df['creator'].notna()]['creator'].unique()
-    creators = [str(c).strip() for c in creators if len(str(c).strip()) > 2]
-    
-    print(f"Found {len(creators)} unique creators")
-    print("Checking first 30 (this takes ~15 seconds)...\n")
-    
-    results = []
-    
-    for i, creator in enumerate(creators[:30], 1):
-        print(f"[{i}/30] {creator[:60]}...")
-        
-        match = lookup_creator_in_library_of_congress(creator)
-        
-        if match:
-            results.append({
-                'original_name': creator,
-                'official_name': match['official_name'],
-                'authority_uri': match['authority_uri'],
-                'confidence': match['confidence']
-            })
-        else:
-            results.append({
-                'original_name': creator,
-                'official_name': '',
-                'authority_uri': '',
-                'confidence': 'NO_MATCH'
-            })
-        
-        sleep(0.5)
-    
-    df_results = pd.DataFrame(results)
-    df_results.to_csv("outputs/reconciled_creators.csv", index=False)
-    
-    matched = len([r for r in results if r['confidence'] != 'NO_MATCH'])
-    print(f"\n✅ Done!")
-    print(f"   Matched: {matched}/30")
-    print(f"   Saved to: outputs/reconciled_creators.csv")
+def collect(table, kind):
+    split, column = (values, "creator") if kind == "creators" else (terms, "subject")
+    return Counter(t for cell in table[column] for t in split(cell) if len(key(t)) > 2)
 
-def reconcile_all_subjects():
-    print("\n" + "="*60)
-    print("MATCHING SUBJECT TERMS")
-    print("="*60 + "\n")
-    
-    df = pd.read_csv("data/raw_collections.csv")
-    
-    all_subjects = set()
-    for subj in df[df['subject'].notna()]['subject']:
-        subj_str = str(subj)
-        parts = [s.strip() for s in subj_str.replace(';', ',').split(',')]
-        all_subjects.update([p for p in parts if len(p) > 2])
-    
-    subjects_list = list(all_subjects)[:20]
-    
-    print(f"Found {len(all_subjects)} unique subjects")
-    print(f"Checking first 20 (this takes ~10 seconds)...\n")
-    
-    results = []
-    
-    for i, subject in enumerate(subjects_list, 1):
-        print(f"[{i}/20] {subject[:60]}...")
-        
-        match = lookup_subject_in_library_of_congress(subject)
-        
-        if match:
-            results.append({
-                'original_subject': subject,
-                'official_term': match['official_term'],
-                'authority_uri': match['authority_uri'],
-                'confidence': match['confidence']
-            })
-        else:
-            results.append({
-                'original_subject': subject,
-                'official_term': '',
-                'authority_uri': '',
-                'confidence': 'NO_MATCH'
-            })
-        
-        sleep(0.5)
-    
-    df_results = pd.DataFrame(results)
-    df_results.to_csv("outputs/reconciled_subjects.csv", index=False)
-    
-    matched = len([r for r in results if r['confidence'] != 'NO_MATCH'])
-    print(f"\n✅ Done!")
-    print(f"   Matched: {matched}/20")
-    print(f"   Saved to: outputs/reconciled_subjects.csv")
 
 if __name__ == "__main__":
-    print("🔗 Authority Reconciliation Tool")
-    print("Matching names and subjects to Library of Congress\n")
-    
-    reconcile_all_creators()
-    reconcile_all_subjects()
-    
-    print("\n" + "="*60)
-    print("ALL DONE!")
-    print("="*60)
+    args = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    args.add_argument("--limit", type=int, default=100, help="how many of each to check, most used first")
+    limit = args.parse_args().limit
+    data = load(RAW)
+    OUT.mkdir(exist_ok=True)
+    for kind, file in FILES.items():
+        found = collect(data, kind)
+        chosen = sorted(found, key=lambda t: (-found[t], t))[:limit]
+        with ThreadPoolExecutor(3) as pool:  # a gentle pace for a public service
+            rows = list(pool.map(lambda t: look_up(t, file), chosen))
+        report = pd.DataFrame(rows)
+        report.insert(1, "records", [found[t] for t in chosen])
+        report.to_csv(OUT / f"reconciled_{kind}.csv", index=False, encoding="utf-8")
+        print(f"{kind}: checked {len(rows)} of {len(found)}. {report.status.value_counts().to_dict()}")

@@ -1,0 +1,1265 @@
+{
+ "applied_at": "2026-12-28T12:47:42+00:00",
+ "changes": [
+  {
+   "record_id": "hopenationrssfeed_201610",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "SatRss_20170415",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "guisettings_20160411",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "ListingXMLtestJulyCopy",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "all_2",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "kitchen_201804",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "TheWongTakes19_RSS",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "ClarishasPlaylists",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "Minn73Stats",
+   "field": "date",
+   "old_value": "2023-06-27T00:00:00Z",
+   "new_value": "2023-06-27",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "KIDSChannels",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "rhilariodasilva_ymail_Man_20180113",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "AdvancedSettings_201705",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "RSSFeedRohas",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "sport_20171126_0301",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "phantom_201804",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "xipa.Dr.dros6",
+   "field": "language",
+   "old_value": "Welsh",
+   "new_value": "wel",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "about-os-x-lion",
+   "field": "date",
+   "old_value": "2011-01-01T00:00:00Z",
+   "new_value": "2011-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "about-os-x-lion",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "primeiraregrapodcast_gmail_Feed_20180214",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "MusicMenu_201805",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "phantom_20180402",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "TvShowMenu_201805",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "supernatushow_201804",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "devoltaparaataverna_gmail_Feed",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "PersistRatesAndAvailability3",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "com.davincistudio.blackholeio",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "rss.xml_201712",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "google_group_alt.radio.networks.cbc",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "install_20180905_2005",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "girlmoviegirl",
+   "field": "date",
+   "old_value": "2021-01-01T00:00:00Z",
+   "new_value": "2021-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "msab.tar",
+   "field": "date",
+   "old_value": "2023-01-01T00:00:00Z",
+   "new_value": "2023-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "goodreads_library_export_202202",
+   "field": "date",
+   "old_value": "2022-02-24T00:00:00Z",
+   "new_value": "2022-02-24",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "war-poem",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "OLIBRecordExport",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "toilets_202406",
+   "field": "date",
+   "old_value": "2010-01-01T00:00:00Z",
+   "new_value": "2010-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "twitch-videos-1663518126",
+   "field": "date",
+   "old_value": "2022-11-26T00:00:00Z",
+   "new_value": "2022-11-26",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "ultrabox",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "twitter-2020-06-22-93eccd5ac1d067e3ac15b2b85ba56b5a4354f0bbc2c4c1d50e43d56d46ce8c27",
+   "field": "date",
+   "old_value": "2020-01-01T00:00:00Z",
+   "new_value": "2020-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "twitter-2020-06-22-93eccd5ac1d067e3ac15b2b85ba56b5a4354f0bbc2c4c1d50e43d56d46ce8c27",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "treasures-of-the-aleppo-community",
+   "field": "date",
+   "old_value": "2002-04-20T00:00:00Z",
+   "new_value": "2002-04-20",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "tuan.-vu-lien.-khuc.-bong.-co.-may",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "tubemate-youtube-downloader-2-4-8",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "wiley2016",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "www.msn.com",
+   "field": "date",
+   "old_value": "2024-12-27T00:00:00Z",
+   "new_value": "2024-12-27",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "arabicbooksaboutbirds",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "taiwan-and-new-zealand-show-business-travels-future-financial-times",
+   "field": "date",
+   "old_value": "2020-11-30T00:00:00Z",
+   "new_value": "2020-11-30",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "9789381450840",
+   "field": "date",
+   "old_value": "2013-06-15T00:00:00Z",
+   "new_value": "2013-06-15",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "watched_guide",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "weedsymbol",
+   "field": "date",
+   "old_value": "2016-10-03T00:00:00Z",
+   "new_value": "2016-10-03",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "update19_201910",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "user-script_20240915_0307",
+   "field": "date",
+   "old_value": "2024-03-27T00:00:00Z",
+   "new_value": "2024-03-27",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "user-script_20240915_2336",
+   "field": "date",
+   "old_value": "2024-06-03T00:00:00Z",
+   "new_value": "2024-06-03",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "user-script_20240917_0241",
+   "field": "date",
+   "old_value": "2024-07-10T00:00:00Z",
+   "new_value": "2024-07-10",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "user-script_20241005",
+   "field": "date",
+   "old_value": "2023-08-15T00:00:00Z",
+   "new_value": "2023-08-15",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "watusi2_202002",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "vocaloid-songs-covers",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "virus_202005",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "view1_201909",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "worldzine-links",
+   "field": "date",
+   "old_value": "2020-01-01T00:00:00Z",
+   "new_value": "2020-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "dippers-and-mabels-guide-to-mystery-and-nonstop-fun",
+   "field": "date",
+   "old_value": "2012-01-23T00:00:00Z",
+   "new_value": "2012-01-23",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "supplementary-activities-for-statistics-in-high-school-using-geo-gebra-1",
+   "field": "date",
+   "old_value": "2022-01-03T00:00:00Z",
+   "new_value": "2022-01-03",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "sanyi-rodriguez-taboada-doctrinal-signature",
+   "field": "date",
+   "old_value": "2025-11-13T00:00:00Z",
+   "new_value": "2025-11-13",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "welcome-to-waihola",
+   "field": "date",
+   "old_value": "2024-04-29T00:00:00Z",
+   "new_value": "2024-04-29",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "Legko",
+   "field": "date",
+   "old_value": "2025-01-01T00:00:00Z",
+   "new_value": "2025-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "wikineosvrcom-20231018-wikidump",
+   "field": "date",
+   "old_value": "2023-10-18T00:00:00Z",
+   "new_value": "2023-10-18",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "44AbTrainingArchive",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "sonu-vir-1",
+   "field": "date",
+   "old_value": "2024-01-07T00:00:00Z",
+   "new_value": "2024-01-07",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "MicathonZeusA2",
+   "field": "date",
+   "old_value": "2016-10-01T00:00:00Z",
+   "new_value": "2016-10-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "guisettings_201906",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "h-pt_20231114",
+   "field": "date",
+   "old_value": "2020-06-03T00:00:00Z",
+   "new_value": "2020-06-03",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "guide_online_20200716",
+   "field": "language",
+   "old_value": "German",
+   "new_value": "ger",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "guide_online_20201028",
+   "field": "language",
+   "old_value": "Akan",
+   "new_value": "aka",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "WelcometoEntertainmentFreedom_201603",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "descriptions-etoile-exploration-by-laurent-guidali-2012-2020",
+   "field": "date",
+   "old_value": "2012-01-01T00:00:00Z",
+   "new_value": "2012-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "704747334-evolve-1-quiz-book",
+   "field": "date",
+   "old_value": "2022-01-01T00:00:00Z",
+   "new_value": "2022-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "1.0.8PRO2",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "1512546",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "ti-freakware-lachprog-main-page",
+   "field": "date",
+   "old_value": "2006-02-03T00:00:00Z",
+   "new_value": "2006-02-03",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "5C891FF1_201708",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "20240101_20240101_0545",
+   "field": "date",
+   "old_value": "2024-01-01T00:00:00Z",
+   "new_value": "2024-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "random-flushyourmeds",
+   "field": "date",
+   "old_value": "2025-01-10T00:00:00Z",
+   "new_value": "2025-01-10",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "readings_20190918",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "rss-feeds-1",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "redhat_Info",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "shell_202006",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "sarah-marble-stewart-journal_202005",
+   "field": "date",
+   "old_value": "1936-01-01T00:00:00Z",
+   "new_value": "1936-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "playlist_generator",
+   "field": "date",
+   "old_value": "1111-11-11T00:00:00Z",
+   "new_value": "1111-11-11",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "playlist-1_202311",
+   "field": "date",
+   "old_value": "2023-11-08T00:00:00Z",
+   "new_value": "2023-11-08",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "playlist-5",
+   "field": "date",
+   "old_value": "2023-11-08T00:00:00Z",
+   "new_value": "2023-11-08",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "playlist-6",
+   "field": "date",
+   "old_value": "2023-11-08T00:00:00Z",
+   "new_value": "2023-11-08",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "planetstream14",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "perfildevalacaussosu",
+   "field": "date",
+   "old_value": "2020-03-04T00:00:00Z",
+   "new_value": "2020-03-04",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "perfildevalacaussosu",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "physical-education-pedagogy_20210827",
+   "field": "date",
+   "old_value": "2021-08-27T00:00:00Z",
+   "new_value": "2021-08-27",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "systemic-resonance-framework-v-1_202510",
+   "field": "date",
+   "old_value": "2025-10-31T00:00:00Z",
+   "new_value": "2025-10-31",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "r-051-pldt_202409",
+   "field": "date",
+   "old_value": "2024-09-22T00:00:00Z",
+   "new_value": "2024-09-22",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "rough-night-support-4",
+   "field": "date",
+   "old_value": "2025-04-09T00:00:00Z",
+   "new_value": "2025-04-09",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "sah_20201024",
+   "field": "language",
+   "old_value": "German",
+   "new_value": "ger",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "proust-said-that-issue-10-for-archive.org",
+   "field": "date",
+   "old_value": "2020-11-01T00:00:00Z",
+   "new_value": "2020-11-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "prvepre201920fromjeffery20190603t14122",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "presentacion-maniobra-de-desmontaje-de-desaereador",
+   "field": "language",
+   "old_value": "ell",
+   "new_value": "gre",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "primary-class-8-kcpe-second-prediction",
+   "field": "date",
+   "old_value": "2023-01-06T00:00:00Z",
+   "new_value": "2023-01-06",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "pubg-joker-hijackerv-19.3",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "pubgnoaimpotuaeapps0.17.0",
+   "field": "language",
+   "old_value": "Corsican",
+   "new_value": "cos",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "posts_202005",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "t_20200923",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "sunny-tom-black",
+   "field": "date",
+   "old_value": "2020-01-01T00:00:00Z",
+   "new_value": "2020-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "superhero_202004",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "thefallodthefrench",
+   "field": "date",
+   "old_value": "2025-01-23T00:00:00Z",
+   "new_value": "2025-01-23",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "twitter-owl",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "presentation-vibewear-elevate-your-vibe",
+   "field": "date",
+   "old_value": "2025-11-01T00:00:00Z",
+   "new_value": "2025-11-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "unhappy-wallpapers-hd",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "uncertain_convolk",
+   "field": "date",
+   "old_value": "2019-12-04T00:00:00Z",
+   "new_value": "2019-12-04",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "gbv-revs-2006b-04-23-2012-2019",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "comparative-perspective-of-cbc-implementation",
+   "field": "date",
+   "old_value": "2022-10-14T00:00:00Z",
+   "new_value": "2022-10-14",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "toronto-pearson-growth-connectivity-capacity",
+   "field": "date",
+   "old_value": "2015-09-01T00:00:00Z",
+   "new_value": "2015-09-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "second-eresources-on-school-refusal",
+   "field": "date",
+   "old_value": "2024-03-06T00:00:00Z",
+   "new_value": "2024-03-06",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "google_group_ufo-collective",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "martosudiro-dictionary-5507",
+   "field": "date",
+   "old_value": "2024-08-27T00:00:00Z",
+   "new_value": "2024-08-27",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "vavoo.json_20210815",
+   "field": "date",
+   "old_value": "2021-08-14T00:00:00Z",
+   "new_value": "2021-08-14",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "neocities-fsfederation-feb-04-2020",
+   "field": "date",
+   "old_value": "2020-02-04T00:00:00Z",
+   "new_value": "2020-02-04",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "neocities-fsfederation-feb-04-2020",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "FootballRunner",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "yunowadidis-renoise-keybindings",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "exemplo_201909",
+   "field": "language",
+   "old_value": "Portuguese",
+   "new_value": "por",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "warnung",
+   "field": "date",
+   "old_value": "2009-05-30T00:00:00Z",
+   "new_value": "2009-05-30",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "the-world-at-a-crossroads-by-aaron-j-clarke-final-edit",
+   "field": "date",
+   "old_value": "2025-03-17T00:00:00Z",
+   "new_value": "2025-03-17",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "vr-addicts-gameshow-questions-july",
+   "field": "date",
+   "old_value": "2024-07-16T00:00:00Z",
+   "new_value": "2024-07-16",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "veterans-burial-records-for-livingston-county-from-joseph-p.-reis-archive-collection-circa-1938",
+   "field": "date",
+   "old_value": "1938-01-01T00:00:00Z",
+   "new_value": "1938-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "tsoh_20190715",
+   "field": "date",
+   "old_value": "2019-07-15T00:00:00Z",
+   "new_value": "2019-07-15",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "library-visit-11-5-24",
+   "field": "language",
+   "old_value": "deu",
+   "new_value": "ger",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "love-of-property",
+   "field": "date",
+   "old_value": "2024-12-26T00:00:00Z",
+   "new_value": "2024-12-26",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "pub-131-lab-103121-tracey-qiao-yin-ho",
+   "field": "date",
+   "old_value": "2021-11-02T00:00:00Z",
+   "new_value": "2021-11-02",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "Account_201706",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "B-001-001-897-NLA",
+   "field": "date",
+   "old_value": "2009-01-01T00:00:00Z",
+   "new_value": "2009-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "B-001-003-634-NLA",
+   "field": "date",
+   "old_value": "2010-01-01T00:00:00Z",
+   "new_value": "2010-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "1S2.0S0957582005712817Main_201805",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "papua-neuguinea-leistet-der-marokkanitat-der-sahara-gegenuber-beistand",
+   "field": "language",
+   "old_value": "German",
+   "new_value": "ger",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "programm-plus-134",
+   "field": "language",
+   "old_value": "deu",
+   "new_value": "ger",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "RetratoDaAlmaAtualizado_201801",
+   "field": "date",
+   "old_value": "2018-01-28T00:00:00Z",
+   "new_value": "2018-01-28",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "niedertrauiwacher-zittung-1",
+   "field": "language",
+   "old_value": "fra",
+   "new_value": "fre",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "probatoria",
+   "field": "date",
+   "old_value": "2011-07-27T00:00:00Z",
+   "new_value": "2011-07-27",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "Tarbia2zadNew2",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "2006part26Archive",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "ivs_20200429",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "january-1-2005-in-usa",
+   "field": "date",
+   "old_value": "2005-01-01T00:00:00Z",
+   "new_value": "2005-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "january-1-2005-in-usa",
+   "field": "language",
+   "old_value": "['English', 'English (USA)']",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "infinitely-mario-mario-paint",
+   "field": "date",
+   "old_value": "2024-05-05T00:00:00Z",
+   "new_value": "2024-05-05",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "audioplayer_20200430_2112",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "index_20200701",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "spacefighterproject4",
+   "field": "date",
+   "old_value": "2017-10-26T00:00:00Z",
+   "new_value": "2017-10-26",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "spacefighterproject4",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "splitsider-doug-kenney",
+   "field": "date",
+   "old_value": "2018-02-13T00:00:00Z",
+   "new_value": "2018-02-13",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "athbttray.exe",
+   "field": "date",
+   "old_value": "2011-01-01T00:00:00Z",
+   "new_value": "2011-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "educational-and-general-reader-ebooks",
+   "field": "date",
+   "old_value": "2023-06-30T00:00:00Z",
+   "new_value": "2023-06-30",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "autobiographyofh00geor_0_daisy",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "FurtherReflectionsOnVeritasOuroborosTheActionOfTheModelWaveEquationInPhysicalSys_20190422_2321",
+   "field": "date",
+   "old_value": "2019-04-23T00:00:00Z",
+   "new_value": "2019-04-23",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "FurtherReflectionsOnVeritasOuroborosTheActionOfTheModelWaveEquationInPhysicalSys_20190422_2321",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "FalmouthPublicLibraryMAThreeVoyagesOfAugustusLawrence2006.044.005",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "a_santa_missa_testemunho_de_catalina",
+   "field": "date",
+   "old_value": "2004-03-02T00:00:00Z",
+   "new_value": "2004-03-02",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "economia-politica-uma-introducao-critica_202010",
+   "field": "language",
+   "old_value": "Portuguese",
+   "new_value": "por",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "g10_20250423",
+   "field": "date",
+   "old_value": "2025-04-23T00:00:00Z",
+   "new_value": "2025-04-23",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "u-2001-.",
+   "field": "date",
+   "old_value": "2001-01-01T00:00:00Z",
+   "new_value": "2001-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "donate4_20191227",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "bingoblackseries2",
+   "field": "date",
+   "old_value": "2013-01-01T00:00:00Z",
+   "new_value": "2013-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "i3_20210118",
+   "field": "date",
+   "old_value": "2021-01-18T00:00:00Z",
+   "new_value": "2021-01-18",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "https-erasebook.infoarticlesvideo-unavailable-social-media-platforms-remove-evid",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "love-16-20210530-t-235717-z-001",
+   "field": "date",
+   "old_value": "1989-01-01T00:00:00Z",
+   "new_value": "1989-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "PrivacyPoliciesAndTermsOfUse",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "cmc-docs",
+   "field": "date",
+   "old_value": "2025-03-09T00:00:00Z",
+   "new_value": "2025-03-09",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "convoy-finland-2022-channel-chat-export-2022-02-06",
+   "field": "date",
+   "old_value": "2022-02-06T00:00:00Z",
+   "new_value": "2022-02-06",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "contact_me_202005",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "css_dhsusd7",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "comrade-andropov-would-not-dream-of-such-tremendous-success",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "correspondencia-4a-condessa-de-melo-20200728-t-125049-z-001",
+   "field": "date",
+   "old_value": "2020-07-28T00:00:00Z",
+   "new_value": "2020-07-28",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "crosspromot_202006",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "a-beautiful-story-which-once-again-points-to-allahs-uluww-multaqa-ahl-al-hadeeth",
+   "field": "language",
+   "old_value": "English",
+   "new_value": "eng",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "game-extras-for-ea-titles",
+   "field": "date",
+   "old_value": "2022-01-01T00:00:00Z",
+   "new_value": "2022-01-01",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "english-christian-ebook-ebcwa-bible-commentary-ot-books-daniel-malachi-english",
+   "field": "date",
+   "old_value": "2022-05-20T00:00:00Z",
+   "new_value": "2022-05-20",
+   "status": "CHANGED"
+  },
+  {
+   "record_id": "eclats2vers.tar_202402",
+   "field": "date",
+   "old_value": "2024-02-22T00:00:00Z",
+   "new_value": "2024-02-22",
+   "status": "CHANGED"
+  }
+ ]
+}

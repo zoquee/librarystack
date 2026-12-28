@@ -1,21 +1,101 @@
-original_subject,official_term,authority_uri,confidence
-'BIBLES',,,NO_MATCH
-'bs',,,NO_MATCH
-'2024'],,,NO_MATCH
-'apocalyptic fire',,,NO_MATCH
-'the watcher',,,NO_MATCH
-'Word',,,NO_MATCH
-['nonewnormal',,,NO_MATCH
-YI451,,,NO_MATCH
-'project sekai',,,NO_MATCH
-Edu and general reader ebooks,,,NO_MATCH
-2019,2019-nCoV disease (USE COVID-19 (Disease)),http://id.loc.gov/authorities/subjects/sh2020000570,HIGH
-'metaverse',,,NO_MATCH
-'affordable housing',,,NO_MATCH
-'चम्बल अभिलेखागार इटावा',,,NO_MATCH
-'days',,,NO_MATCH
-'random videos',,,NO_MATCH
-'lion',,,NO_MATCH
-БГПУ,,,NO_MATCH
-gyuguy,,,NO_MATCH
-'jilid2'],,,NO_MATCH
+original,records,status,heading,uri
+checkin,8,SIMILAR,Airline check-in agents,
+Greasyfork,4,NO_MATCH,,
+JavaScript,4,SIMILAR,JavaScript (Computer program language),
+User Script,4,NO_MATCH,,
+bloxd.io,4,NO_MATCH,,
+NoLongerAvailable,3,NO_MATCH,,
+NoLongerAvailableNW,3,NO_MATCH,,
+Picture Member,3,NO_MATCH,,
+html,3,SIMILAR,HTML (Document markup language),
+music,3,AMBIGUOUS,Music | Music | Music,http://id.loc.gov/authorities/subjects/sh99001795 | http://id.loc.gov/authorities/subjects/sh99001945 | http://id.loc.gov/authorities/subjects/sh85088762
+test,3,SIMILAR,Test anxiety,
+text,3,SIMILAR,Text data mining,
+A300,2,SIMILAR,Airbus A300 (Jet transport),
+HistoricalPreservation,2,NO_MATCH,,
+Hitchabitch,2,NO_MATCH,,
+Nightspace,2,NO_MATCH,,
+PDF,2,SIMILAR,PDF (Computer file format),
+PROPHECIES,2,AMBIGUOUS,Prophecies | Prophecies,http://id.loc.gov/authorities/subjects/sh2002011430 | http://id.loc.gov/authorities/subjects/sh85107523
+Prophecy,2,EXACT,Prophecy,http://id.loc.gov/authorities/subjects/sh85107525
+RavenWreath,2,NO_MATCH,,
+Regal Academy,2,NO_MATCH,,
+conspiracy,2,EXACT,Conspiracy,http://id.loc.gov/authorities/subjects/sh85031300
+dsr,2,SIMILAR,D̲sr (The Egyptian word),
+json,2,SIMILAR,JSON (Document markup language),
+linux,2,SIMILAR,Linux device drivers (Computer programs),
+menuu,2,NO_MATCH,,
+reddit,2,SIMILAR,Redditt family,
+script,2,SIMILAR,Script clerks,
+superhero,2,SIMILAR,Child superheroes,
+tonnis,2,SIMILAR,Tennis family,
+txt,2,NO_MATCH,,
+ucla,2,NO_MATCH,,
+"""Improve your financial literacy""",1,NO_MATCH,,
+#Love,1,EXACT,Love,http://id.loc.gov/authorities/subjects/sh85078519
+#QURAN,1,SIMILAR,Qurʼan--Psychology,
+#property,1,EXACT,Property,http://id.loc.gov/authorities/subjects/sh85107496
+#نگارگری #بدرالسماء #persian_art #persian_painting,1,NO_MATCH,,
+04092025,1,NO_MATCH,,
+0fa 6daa 4d 9698cb 924a 60c 00f 12e 018f,1,NO_MATCH,,
+1001 Nights,1,NO_MATCH,,
+14vvsssssss,1,NO_MATCH,,
+2021 Item 5-I Density Bonus for Ed Murphy project - Exhibit 2 Tract Map,1,NO_MATCH,,
+2024 against Loudly.com,1,NO_MATCH,,
+257257,1,NO_MATCH,,
+2tret,1,NO_MATCH,,
+6.0,1,SIMILAR,B17 (Steam locomotives),
+6.2V.4ylF'n'epoR,1,NO_MATCH,,
+627pm,1,NO_MATCH,,
+75208,1,NO_MATCH,,
+84ti4,1,NO_MATCH,,
+A Santa Missa,1,NO_MATCH,,
+ASHLEIGH MUNASHE DEVE,1,NO_MATCH,,
+Abu Dhafir,1,NO_MATCH,,
+Acadamy,1,NO_MATCH,,
+Academic Identity,1,NO_MATCH,,
+Account is text,1,NO_MATCH,,
+Advertising,1,EXACT,Advertising,http://id.loc.gov/authorities/subjects/sh85001086
+Agribusiness Management,1,NO_MATCH,,
+Agricultural Sciences,1,SIMILAR,AGRIS (Information retrieval system),
+Agricultural Sciences Complete,1,NO_MATCH,,
+Agriculture 4.0,1,NO_MATCH,,
+Agriculture Economics,1,SIMILAR,Agriculture--Economic aspects,
+Agronomical Engineer,1,NO_MATCH,,
+Airport,1,SIMILAR,Access to airports,
+Alameda City Council Meeting January 19,1,NO_MATCH,,
+Aleppo,1,SIMILAR,Queen's gambit (Chess),
+Alison Grimes,1,NO_MATCH,,
+American Folk Art,1,SIMILAR,African American folk art,
+Andropov,1,NO_MATCH,,
+Animal House,1,SIMILAR,Animal housing,
+Arquivo Pessoal,1,NO_MATCH,,
+Art,1,AMBIGUOUS,Art | Art | Art,http://id.loc.gov/authorities/subjects/sh99001267 | http://id.loc.gov/authorities/subjects/sh99001934 | http://id.loc.gov/authorities/subjects/sh85007461
+Art History,1,EXACT,Art--History,http://id.loc.gov/authorities/subjects/sh85007488
+Artist housing,1,SIMILAR,"Westbeth Artists' Housing (New York, N.Y.)",
+Athleisure,1,NO_MATCH,,
+BIBLES,1,SIMILAR,Children's Bibles,
+Beheg,1,NO_MATCH,,
+Bible,1,EXACT,Bible,http://id.loc.gov/authorities/subjects/sh85013576
+Bibles,1,SIMILAR,Children's Bibles,
+Bingo,1,EXACT,Bingo,http://id.loc.gov/authorities/subjects/sh85014100
+Black PS2 16:9,1,NO_MATCH,,
+Bold,1,SIMILAR,Boldface type,
+Book,1,SIMILAR,"Booksellers and bookselling--Colportage, subscription trade, etc.",
+Brasil,1,SIMILAR,Brazil family,
+Bunjee Jumper,1,NO_MATCH,,
+Business,1,EXACT,Business,http://id.loc.gov/authorities/subjects/sh85018260
+Byzantium Novum,1,NO_MATCH,,
+Bzbs,1,NO_MATCH,,
+CIP,1,SIMILAR,CIP-L (Computer program language),
+CPA,1,SIMILAR,Accounting--Examinations,
+CV19,1,NO_MATCH,,
+Canada,1,SIMILAR,Canada--Administrative and political divisions,
+Cannabis,1,EXACT,Cannabis,http://id.loc.gov/authorities/subjects/sh85019610
+Card,1,SIMILAR,Houses of cards (Playing card constructions),
+Carpet cleaning San Diego,1,NO_MATCH,,
+Carpet cleaning services,1,NO_MATCH,,
+Casual Style,1,NO_MATCH,,
+Catalina,1,SIMILAR,Santa Catalina Island (Calif.),
+Censorship,1,AMBIGUOUS,Censorship | Censorship,http://id.loc.gov/authorities/subjects/sh85021828 | http://id.loc.gov/authorities/subjects/sh99004926
+Chambal-Archives-Etawah,1,NO_MATCH,,
