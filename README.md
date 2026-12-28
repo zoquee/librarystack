@@ -34,7 +34,7 @@ The date, language, creator and subject checks run if the file has columns calle
 | `2023-06-27T00:00:00Z` | Changed to `2023-06-27` |
 | A blank creator or date | Listed for a person, never filled in |
 | `03/04/2021` | Listed for a person, since it could be March or April |
-| `NASA`, or `Dr.` in a name | Listed for a person |
+| `JANE SMITH`, or `Dr.` in a name | Listed for a person |
 
 A fix is skipped if the value has changed since the check. The source file never changes.
 
