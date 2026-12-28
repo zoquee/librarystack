@@ -1,6 +1,6 @@
 # LibraryStack: Metadata QA & Authority Reconciliation Tool
 
-Finds gaps and inconsistencies in collection records, fixes the ones that are certain and leaves the rest for a person. It also looks up creators and subjects in the Library of Congress name and subject files.
+Finds gaps and inconsistencies in collection records, fixes the ones that only need a new format and leaves the rest for a person. It also looks up creators and subjects in the Library of Congress name and subject files.
 
 ## Run it
 
@@ -45,7 +45,7 @@ A fix is skipped if the value has changed since the check. The source file never
 - 96 creator names checked: 17 match one Library of Congress heading, 6 match several, 18 only found similar names and 55 found nothing.
 - The 100 most used subject terms checked: 10 match one heading, 4 match several, 33 only found similar terms and 53 found nothing.
 
-Looked up on 28 December 2026. A match means the words are the same. It does not prove that it is the same person, so someone should confirm it before using the link. Many of these records are user uploads with file names or nicknames in the creator field, which explains many of the misses.
+Looked up on 28 December 2026. A match means that a heading's main or alternate name has the same words, ignoring dates and word order. Each search reads up to 20 results, so a match further down is missed. It does not prove that it is the same person, so someone should confirm it before using the link. Many of these records are user uploads with file names or nicknames in the creator field, which explains many of the misses.
 
 ## Tests
 
